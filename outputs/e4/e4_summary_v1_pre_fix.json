@@ -1,0 +1,77 @@
+{
+  "E4a_sensor_subset_drift": {
+    "B2_late": {
+      "keep_30": 0.8176471244154147,
+      "keep_10": 0.8164729059455054,
+      "keep_0": 0.8289691219136559
+    },
+    "B3_static_residual": {
+      "keep_30": 0.9355520102671967,
+      "keep_10": 0.9337748228651617,
+      "keep_0": 0.938021986541632
+    },
+    "B6_argf": {
+      "keep_30": 0.9349402213912968,
+      "keep_10": 0.9304023509875883,
+      "keep_0": 0.9308466492277179
+    },
+    "B6_argf_rbp_gate_mean": {
+      "keep_30": 0.6345481276512146,
+      "keep_10": 0.41170063614845276,
+      "keep_0": 0.0
+    }
+  },
+  "E4b_modality_removal": {
+    "B2_late": {
+      "full": 0.8176471244154147,
+      "no_rbp": 0.8289691219136559,
+      "no_structure": 0.8634908713660987
+    },
+    "B3_static_residual": {
+      "full": 0.9355520102671967,
+      "no_rbp": 0.938021986541632,
+      "no_structure": 0.934257865585228
+    },
+    "B6_argf": {
+      "full": 0.9349402213912968,
+      "no_rbp": 0.9308466492277179,
+      "no_structure": 0.9349973134653713
+    }
+  },
+  "E4c_cross_label_space_12to6": {
+    "B2_late": 0.7226669016937354,
+    "B3_static_residual": 0.8159097997207331,
+    "B6_argf": 0.8154071023946635
+  },
+  "E4d_input_corruption_robustness": {
+    "B2_late": {
+      "clean": 0.8176471244154147,
+      "rbp_noise_nonpresence": 0.8193878073005344,
+      "seq_mask_all_windows": 0.30166418603166073,
+      "seq_mask_41_only": 0.6233326248005284,
+      "seq_mask_101_only": 0.5273048663636694,
+      "seq_mask_201_only": 0.7339064859579139
+    },
+    "B3_static_residual": {
+      "clean": 0.9355520102671967,
+      "rbp_noise_nonpresence": 0.9361910595614306,
+      "seq_mask_all_windows": 0.40781189350400987,
+      "seq_mask_41_only": 0.7892339666263529,
+      "seq_mask_101_only": 0.8454190481528954,
+      "seq_mask_201_only": 0.7829489126460808
+    },
+    "B6_argf": {
+      "clean": 0.9349402213912968,
+      "rbp_noise_nonpresence": 0.9349890238695796,
+      "seq_mask_all_windows": 0.41890405092973815,
+      "seq_mask_41_only": 0.8299777472759766,
+      "seq_mask_101_only": 0.8537816761912029,
+      "seq_mask_201_only": 0.9239107464511348,
+      "gate_diagnostics": {
+        "mean_rbp_gate_clean": 0.6345481276512146,
+        "mean_rbp_gate_under_noise": 0.6345478296279907,
+        "note": "presence channel unchanged; availability anchor fixed"
+      }
+    }
+  }
+}

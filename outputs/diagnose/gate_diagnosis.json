@@ -1,0 +1,37 @@
+{
+  "sensor_subset": {
+    "keep_30": {
+      "macro_AUPR": 0.8730680776765716,
+      "rbp_gate_mean": 0.1471288651227951,
+      "rbp_anchor_mean": 0.14734022319316864
+    },
+    "keep_20": {
+      "macro_AUPR": 0.8729951095939508,
+      "rbp_gate_mean": 0.09596743434667587,
+      "rbp_anchor_mean": 0.09608529508113861
+    },
+    "keep_10": {
+      "macro_AUPR": 0.8607556082437847,
+      "rbp_gate_mean": 0.04907796531915665,
+      "rbp_anchor_mean": 0.04913099482655525
+    },
+    "keep_5": {
+      "macro_AUPR": 0.8606988337342002,
+      "rbp_gate_mean": 0.024282751604914665,
+      "rbp_anchor_mean": 0.024307290092110634
+    },
+    "keep_0": {
+      "macro_AUPR": 0.8606805883113267,
+      "rbp_gate_mean": 0.0,
+      "rbp_anchor_mean": 0.0
+    }
+  },
+  "real_vs_shuffle": {
+    "struct_gate_real": 0.6705011129379272,
+    "struct_gate_shuffle": 0.6706295013427734,
+    "rbp_gate_real": 0.1471288651227951,
+    "rbp_gate_shuffle": 0.1471298485994339,
+    "macro_AUPR_real": 0.8730680776765716,
+    "macro_AUPR_shuffled": 0.867745782339979
+  }
+}

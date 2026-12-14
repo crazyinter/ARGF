@@ -1,0 +1,52 @@
+{
+  "E2a_authenticity": {
+    "struct_gate_real_mean": 0.13307611644268036,
+    "struct_gate_shuffled_mean": 0.13307814300060272,
+    "struct_paired_p": 0.011004487983882427,
+    "rbp_gate_real_mean": 0.15399694442749023,
+    "rbp_gate_shuffled_mean": 0.15401312708854675,
+    "rbp_paired_p": 2.6372450137344456e-27
+  },
+  "E2b_gate_gain_correlation": {
+    "struct_gate_gated_contribution_spearman": 0.9196726566709028,
+    "rbp_gate_gated_contribution_spearman": 0.9567473353707385,
+    "struct_gate_raw_delta_spearman": 0.8600045429378813,
+    "rbp_gate_raw_delta_spearman": 0.5466873472726597
+  },
+  "E2d_calibration": {
+    "structure": {
+      "bins": [
+        {
+          "bin": 1,
+          "confidence": 0.1424262523651123,
+          "positive_gain_fraction": 0.9915073328959163,
+          "count": 108211
+        }
+      ],
+      "ece": 0.849081080530804
+    },
+    "rbp": {
+      "bins": [
+        {
+          "bin": 0,
+          "confidence": 0.01989901252090931,
+          "positive_gain_fraction": 0.3502910430030886,
+          "count": 33672
+        },
+        {
+          "bin": 1,
+          "confidence": 0.15890057384967804,
+          "positive_gain_fraction": 0.990434577231932,
+          "count": 16936
+        },
+        {
+          "bin": 2,
+          "confidence": 0.23173163831233978,
+          "positive_gain_fraction": 0.989271392114994,
+          "count": 57603
+        }
+      ],
+      "ece": 0.6362050324825765
+    }
+  }
+}

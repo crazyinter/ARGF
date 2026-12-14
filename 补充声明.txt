@@ -1,0 +1,46 @@
+SUPPLEMENTARY STATEMENTS
+(Non-core boundary statements for the ARGF manuscript. Each point is stated once here,
+so it need not be repeated in the main text.)
+
+1. Scope of the availability guarantee
+The deterministic anchor certifies evidence availability only. It closes an auxiliary channel
+exactly when no usable evidence is present. It does not detect evidence that is present but
+shuffled, noisy, misleading or out of distribution, and it estimates neither aleatoric nor
+epistemic uncertainty. Where evidence is present but corrupted, the anchor stays open and the
+learned gate handles it; no hard guarantee applies to that case.
+
+2. Status of the gate
+The gate is an operationally validated conditional fusion weight, not a calibrated probability
+or a causal quantity. Its calibration error is large (ECE 0.849 for structure and 0.636 for
+RBP), and the structure gate is close to constant across samples.
+
+3. Structure as a derived feature
+The predicted structure is computed from the anchor sequence and is not an independent source.
+Under the current feature construction it shows no consistent independent gain. This is a
+negative result about a representation, not a statement that RNA structure is unrelated to
+modification.
+
+4. Observational status of RBP evidence
+The RBP analysis is observational with no intervention. The defensible reading is that
+site-matched RBP features add predictive information, not that RBP binding causes a
+modification.
+
+5. Cross-species (mouse) run
+The mouse split is a site-level stratified split rather than a cluster split, so its estimates
+may be more optimistic than the cluster-controlled human ones. It also lacks matched mouse RBP
+sensors, sits near the performance ceiling, and is not used as evidence of fusion gain.
+
+6. Partition independence and leakage
+The internal control is exact at 41 nt. No exact duplicate 101/201-nt sequences cross
+partitions, but a large share of test sites have a training neighbour within the window radius
+(0.321 within 20 nt, 0.638 within 50 nt, and 0.809 within 100 nt). Internal estimates are
+therefore 41-nt cluster-controlled with flanking context that may overlap.
+
+7. Reproducibility
+Results are reproducible once the external data, source dependencies, path configuration and a
+compatible runtime environment are obtained. The package is not fully self-contained and does
+not bundle the original external datasets.
+
+8. Task-specific predictor comparison
+The one-versus-rest comparison against published single-modification tools is a reference
+against published tools, not a ranking produced under one identical protocol.

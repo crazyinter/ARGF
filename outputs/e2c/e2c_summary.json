@@ -1,0 +1,69 @@
+{
+  "gate_prior_sensitivity": {
+    "prior_-4.0": {
+      "gate_init_logit": -4.0,
+      "macro_AUPR": 0.9251836812218047,
+      "mean_struct_gate": 0.8839321732521057,
+      "mean_rbp_gate": 0.6397398114204407,
+      "weights_source": "e2c\\prior_-4.0\\model.pt"
+    },
+    "prior_-3.0": {
+      "gate_init_logit": -3.0,
+      "macro_AUPR": 0.9326508323038577,
+      "mean_struct_gate": 0.9350910186767578,
+      "mean_rbp_gate": 0.638310432434082,
+      "weights_source": "e5\\gateinit_-3.0\\model.pt"
+    },
+    "prior_-2.0": {
+      "gate_init_logit": -2.0,
+      "macro_AUPR": 0.9143445443928203,
+      "mean_struct_gate": 0.8893935680389404,
+      "mean_rbp_gate": 0.6397324204444885,
+      "weights_source": "e5\\gateinit_-2.0\\model.pt"
+    },
+    "prior_-1.0": {
+      "gate_init_logit": -1.0,
+      "macro_AUPR": 0.9267553884102266,
+      "mean_struct_gate": 0.9180132150650024,
+      "mean_rbp_gate": 0.6397420167922974,
+      "weights_source": "e5\\gateinit_-1.0\\model.pt"
+    },
+    "prior_0.0": {
+      "gate_init_logit": 0.0,
+      "macro_AUPR": 0.9306007023721645,
+      "mean_struct_gate": 0.9807732701301575,
+      "mean_rbp_gate": 0.6397419571876526,
+      "weights_source": "e2c\\prior_0.0\\model.pt"
+    }
+  },
+  "structure_scale_sensitivity": {
+    "struct_scale_0.1": 0.9174434544632208,
+    "struct_scale_0.25": 0.9216285996157111,
+    "struct_scale_0.5": 0.9240677062140797,
+    "struct_scale_1.0": 0.9237040555713766
+  },
+  "rbp_scale_sensitivity": {
+    "rbp_scale_0.1": 0.9240677062140797,
+    "rbp_scale_0.25": 0.9075995143601966,
+    "rbp_scale_0.5": 0.8538584795319513,
+    "rbp_scale_1.0": 0.6969411984660515
+  },
+  "anchor_temperature_sensitivity": {
+    "k_5.0": {
+      "macro_AUPR": 0.9238420298649609,
+      "mean_rbp_gate": 0.7100407481193542,
+      "mean_rbp_anchor": 0.7100415825843811
+    },
+    "k_10.0": {
+      "macro_AUPR": 0.9240677062140797,
+      "mean_rbp_gate": 0.6397418975830078,
+      "mean_rbp_anchor": 0.6397425532341003
+    },
+    "k_20.0": {
+      "macro_AUPR": 0.9236450064337205,
+      "mean_rbp_gate": 0.5283900499343872,
+      "mean_rbp_anchor": 0.5283905267715454
+    }
+  },
+  "protocol_note": "Prior points are full-scale trained models (E5 runs reused; 0 and -4 added). Scale and anchor-temperature points are inference-time scans of deterministic forward constants on the fixed E1 B6 weights; no retraining and no randomness are involved."
+}

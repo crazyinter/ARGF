@@ -1,0 +1,80 @@
+{
+  "external_renormalisation_sensitivity": {
+    "B0_sequence": {
+      "renormalised_macro_AUPR": 0.753665864297418,
+      "raw_macro_AUPR": 0.7623429087089092,
+      "renormalised_macro_AUC": 0.9426827906899172,
+      "raw_macro_AUC": 0.9478542062194668,
+      "accuracy_identical": true
+    },
+    "B1_early": {
+      "renormalised_macro_AUPR": 0.8012768401166395,
+      "raw_macro_AUPR": 0.807097362468185,
+      "renormalised_macro_AUC": 0.9613519669669127,
+      "raw_macro_AUC": 0.9627962954362933,
+      "accuracy_identical": true
+    },
+    "B2_late": {
+      "renormalised_macro_AUPR": 0.7226669016937354,
+      "raw_macro_AUPR": 0.7586207075629744,
+      "renormalised_macro_AUC": 0.880619880970588,
+      "raw_macro_AUC": 0.8936613744104557,
+      "accuracy_identical": true
+    },
+    "B3_static_residual": {
+      "renormalised_macro_AUPR": 0.8159097997207331,
+      "raw_macro_AUPR": 0.8256846165661864,
+      "renormalised_macro_AUC": 0.9584582246178508,
+      "raw_macro_AUC": 0.9589612952881609,
+      "accuracy_identical": true
+    },
+    "B4_cross_attention": {
+      "renormalised_macro_AUPR": 0.7765288667762444,
+      "raw_macro_AUPR": 0.7948888901983913,
+      "renormalised_macro_AUC": 0.9619928255373194,
+      "raw_macro_AUC": 0.9636458827883062,
+      "accuracy_identical": true
+    },
+    "B5_highway": {
+      "renormalised_macro_AUPR": 0.7921279226161598,
+      "raw_macro_AUPR": 0.8071269385008577,
+      "renormalised_macro_AUC": 0.9550223466759337,
+      "raw_macro_AUC": 0.955408995933098,
+      "accuracy_identical": true
+    },
+    "B6_argf": {
+      "renormalised_macro_AUPR": 0.8154071023946635,
+      "raw_macro_AUPR": 0.8260767070281387,
+      "renormalised_macro_AUC": 0.9618788243159337,
+      "raw_macro_AUC": 0.9636724487769387,
+      "accuracy_identical": true
+    }
+  },
+  "e4a_random_rbp_subsets_B6": {
+    "k5": {
+      "n_random_reps": 10,
+      "mean_macro_AUPR": 0.9098998968713113,
+      "sd": 0.00279689846351151,
+      "min": 0.9064084343411192,
+      "max": 0.9153913622239124
+    },
+    "k10": {
+      "n_random_reps": 10,
+      "mean_macro_AUPR": 0.9158528676292621,
+      "sd": 0.0030743291045694774,
+      "min": 0.9120928555130821,
+      "max": 0.9200928906832494
+    },
+    "k20": {
+      "n_random_reps": 10,
+      "mean_macro_AUPR": 0.9213404635188637,
+      "sd": 0.0014525672395745857,
+      "min": 0.9196605866954525,
+      "max": 0.923796046474327
+    }
+  },
+  "notes": {
+    "external": "raw six columns are used without renormalisation; argmax is unchanged while cross-sample ranking metrics can differ",
+    "e4a": "random subsets isolate evidence-count effects from channel order"
+  }
+}

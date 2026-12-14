@@ -1,0 +1,220 @@
+{
+  "strategy": "sequence",
+  "seed": 42,
+  "best_valid_macro_AUPR": 0.9999434966653142,
+  "test_metrics": {
+    "accuracy": 0.9999725244532366,
+    "balanced_accuracy": 0.9982118428766856,
+    "macro_F1": 0.9983879983622749,
+    "weighted_F1": 0.9999725171746879,
+    "MCC": 0.9997997185287859,
+    "macro_AUC_ovr": 0.9999271019160908,
+    "macro_AUPR_ovr": 0.9986017164411631,
+    "per_class": {
+      "m6A": {
+        "support": 67444,
+        "AUC_ovr": 1.0,
+        "AUPR_ovr": 1.0,
+        "F1": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "MCC_ovr": 1.0
+      },
+      "m5C": {
+        "support": 4784,
+        "AUC_ovr": 0.9999899892507236,
+        "AUPR_ovr": 0.9997515367936133,
+        "F1": 0.9998954958720869,
+        "Precision": 0.999791013584117,
+        "Recall": 1.0,
+        "MCC_ovr": 0.9998881499971046
+      },
+      "m1A": {
+        "support": 9,
+        "AUC_ovr": 1.0,
+        "AUPR_ovr": 1.0,
+        "F1": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "MCC_ovr": 1.0
+      },
+      "m7G": {
+        "support": 6,
+        "AUC_ovr": 1.0,
+        "AUPR_ovr": 1.0,
+        "F1": 1.0,
+        "Precision": 1.0,
+        "Recall": 1.0,
+        "MCC_ovr": 1.0
+      },
+      "Pseudo": {
+        "support": 430,
+        "AUC_ovr": 1.0,
+        "AUPR_ovr": 1.0,
+        "F1": 0.9988358556461001,
+        "Precision": 1.0,
+        "Recall": 0.9976744186046511,
+        "MCC_ovr": 0.9988296308807434
+      },
+      "Nm": {
+        "support": 119,
+        "AUC_ovr": 0.9995726222458216,
+        "AUPR_ovr": 0.9918587618533651,
+        "F1": 0.9915966386554622,
+        "Precision": 0.9915966386554622,
+        "Recall": 0.9915966386554622,
+        "MCC_ovr": 0.9915828783868618
+      }
+    },
+    "confusion_matrix": [
+      [
+        67444,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4784,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        6,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        429,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        118
+      ]
+    ]
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.10145648945434435,
+      "valid_macro_AUPR": 0.9824793534264069
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.01692364983207631,
+      "valid_macro_AUPR": 0.9941001224594572
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.009975562251204695,
+      "valid_macro_AUPR": 0.9955354498052039
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0069330396607205505,
+      "valid_macro_AUPR": 0.9942547706744701
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.007331586925883176,
+      "valid_macro_AUPR": 0.9972476934876071
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.003537930072203967,
+      "valid_macro_AUPR": 0.9985399440029431
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.00458660451240235,
+      "valid_macro_AUPR": 0.998559528046572
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.00343664522517499,
+      "valid_macro_AUPR": 0.9987889906677004
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.002822544056114212,
+      "valid_macro_AUPR": 0.9985539016020838
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.00207818271171961,
+      "valid_macro_AUPR": 0.9999434966653142
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.0021325229051595124,
+      "valid_macro_AUPR": 0.9999650662675763
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.0020265266683450315,
+      "valid_macro_AUPR": 0.9999544460453039
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.002869471685409814,
+      "valid_macro_AUPR": 0.9999406384207269
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.0017811199865304917,
+      "valid_macro_AUPR": 1.0
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.0027564982315689676,
+      "valid_macro_AUPR": 1.0
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.00029931476744780015,
+      "valid_macro_AUPR": 1.0
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.0008133584304816256,
+      "valid_macro_AUPR": 1.0
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.0003421126847844633,
+      "valid_macro_AUPR": 1.0
+    }
+  ],
+  "class_names": [
+    "m6A",
+    "m5C",
+    "m1A",
+    "m7G",
+    "Pseudo",
+    "Nm"
+  ]
+}

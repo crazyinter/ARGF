@@ -1,0 +1,8 @@
+{
+  "max_rows": 100000,
+  "epochs": 20,
+  "seed": 42,
+  "internal_seq_logits_macro_AUPR": 0.8510380331670402,
+  "external_seq_head_macro_AUPR": 0.8850468520026321,
+  "absolute_difference": 0.034008818835591925
+}

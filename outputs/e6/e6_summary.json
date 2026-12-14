@@ -1,0 +1,191 @@
+{
+  "argf_per_class_ovr": {
+    "Am": {
+      "n_positive_test": 144,
+      "n_positive_valid": 132,
+      "tools": [
+        "2OMe-LM",
+        "H2Opred"
+      ],
+      "AUPR": 0.8851694307460363,
+      "AUC": 0.9967074502649076,
+      "threshold_validation": 0.08999803912819214,
+      "MCC_validation_threshold": 0.7306982620149891,
+      "F1_validation_threshold": 0.7204610951008645,
+      "MCC_fixed_0.5": 0.8451976763753025,
+      "F1_fixed_0.5": 0.845360824742268
+    },
+    "Cm": {
+      "n_positive_test": 148,
+      "n_positive_valid": 147,
+      "tools": [
+        "2OMe-LM",
+        "H2Opred"
+      ],
+      "AUPR": 0.6357422744654786,
+      "AUC": 0.9979754990269689,
+      "threshold_validation": 0.8999334812394796,
+      "MCC_validation_threshold": 0.5952205571236093,
+      "F1_validation_threshold": 0.5819672131147541,
+      "MCC_fixed_0.5": 0.585146923773818,
+      "F1_fixed_0.5": 0.5855263157894737
+    },
+    "Gm": {
+      "n_positive_test": 170,
+      "n_positive_valid": 209,
+      "tools": [
+        "2OMe-LM",
+        "H2Opred"
+      ],
+      "AUPR": 0.9967421416069125,
+      "AUC": 0.9999945009982594,
+      "threshold_validation": 0.7499990165345671,
+      "MCC_validation_threshold": 0.9614023893892262,
+      "F1_validation_threshold": 0.9614243323442137,
+      "MCC_fixed_0.5": 0.9618208195719729,
+      "F1_fixed_0.5": 0.9618768328445748
+    },
+    "Um": {
+      "n_positive_test": 247,
+      "n_positive_valid": 265,
+      "tools": [
+        "2OMe-LM",
+        "H2Opred"
+      ],
+      "AUPR": 0.879369153776439,
+      "AUC": 0.9997063236103443,
+      "threshold_validation": 0.5199926235147059,
+      "MCC_validation_threshold": 0.8033646470919218,
+      "F1_validation_threshold": 0.803347280334728,
+      "MCC_fixed_0.5": 0.8058122239435934,
+      "F1_fixed_0.5": 0.8058455114822547
+    },
+    "m1A": {
+      "n_positive_test": 116,
+      "n_positive_valid": 91,
+      "tools": [
+        "m1A-Ensem",
+        "m1A-pred",
+        "DeepPromise"
+      ],
+      "AUPR": 0.822320093950581,
+      "AUC": 0.9963483988381867,
+      "threshold_validation": 0.8699805023875107,
+      "MCC_validation_threshold": 0.7734728583730226,
+      "F1_validation_threshold": 0.7733333333333333,
+      "MCC_fixed_0.5": 0.7101623052452977,
+      "F1_fixed_0.5": 0.7
+    },
+    "m5C": {
+      "n_positive_test": 4588,
+      "n_positive_valid": 4574,
+      "tools": [
+        "m5C-iEnsem"
+      ],
+      "AUPR": 0.9981868216621363,
+      "AUC": 0.9999327871275983,
+      "threshold_validation": 0.029999908475383804,
+      "MCC_validation_threshold": 0.9879615102460886,
+      "F1_validation_threshold": 0.988438681793625,
+      "MCC_fixed_0.5": 0.9856490045057397,
+      "F1_fixed_0.5": 0.9862565445026178
+    },
+    "m5U": {
+      "n_positive_test": 6,
+      "n_positive_valid": 7,
+      "tools": [
+        "m5U-HybridNet",
+        "m5UPred",
+        "DBm5U-Deep"
+      ],
+      "AUPR": 1.0,
+      "AUC": 1.0,
+      "threshold_validation": 0.009998809466228964,
+      "MCC_validation_threshold": 0.738531882027794,
+      "F1_validation_threshold": 0.7058823529411765,
+      "MCC_fixed_0.5": 0.8164852621036368,
+      "F1_fixed_0.5": 0.8
+    },
+    "m6A": {
+      "n_positive_test": 87939,
+      "n_positive_valid": 87919,
+      "tools": [
+        "m6A-TSHub",
+        "SRAMP",
+        "WHISTLE",
+        "deepSRAMP"
+      ],
+      "AUPR": 0.9995557855238446,
+      "AUC": 0.9986292088901619,
+      "threshold_validation": 0.19999893066068708,
+      "MCC_validation_threshold": 0.9778685980638951,
+      "F1_validation_threshold": 0.9958829066905601,
+      "MCC_fixed_0.5": 0.9764965810727623,
+      "F1_fixed_0.5": 0.9955925591023607
+    },
+    "m6Am": {
+      "n_positive_test": 0,
+      "n_positive_valid": 1,
+      "tools": [],
+      "AUPR": null,
+      "AUC": null,
+      "MCC": null,
+      "F1": null,
+      "note": "no positive or no negative samples on test"
+    },
+    "m7G": {
+      "n_positive_test": 92,
+      "n_positive_valid": 90,
+      "tools": [
+        "MCAMEF-BERT",
+        "iRNA-m7G"
+      ],
+      "AUPR": 0.988160751815863,
+      "AUC": 0.9999900471983969,
+      "threshold_validation": 0.06999994999714167,
+      "MCC_validation_threshold": 0.9591308184280021,
+      "F1_validation_threshold": 0.9583333333333334,
+      "MCC_fixed_0.5": 0.9289155243177125,
+      "F1_fixed_0.5": 0.9289617486338798
+    },
+    "Y": {
+      "n_positive_test": 495,
+      "n_positive_valid": 552,
+      "tools": [
+        "Definer",
+        "iRNA-PseU",
+        "Meta-PseU",
+        "PseUdeep",
+        "PIANO",
+        "Porpoise"
+      ],
+      "AUPR": 0.965477178595036,
+      "AUC": 0.9998444938073219,
+      "threshold_validation": 0.14999676501675452,
+      "MCC_validation_threshold": 0.8955926248174129,
+      "F1_validation_threshold": 0.8950914340712224,
+      "MCC_fixed_0.5": 0.9038114614532985,
+      "F1_fixed_0.5": 0.9041916167664671
+    },
+    "AtoI": {
+      "n_positive_test": 14266,
+      "n_positive_valid": 14264,
+      "tools": [
+        "ADAR-GPT",
+        "InosinePredict"
+      ],
+      "AUPR": 0.9940211362125508,
+      "AUC": 0.9982391987067012,
+      "threshold_validation": 0.6999997496957593,
+      "MCC_validation_threshold": 0.9691719530944278,
+      "F1_validation_threshold": 0.9730919417820376,
+      "MCC_fixed_0.5": 0.9682106448554679,
+      "F1_fixed_0.5": 0.9723985550450671
+    }
+  },
+  "metric_convention": {
+    "ranking": "AUPR and AUC use continuous scores and are threshold-free",
+    "thresholded": "MCC and F1 use a per-class threshold selected on the validation set; fixed 0.5 values are shown for reference"
+  },
+  "protocol_note": "Published tool scores are original-paper reported values under each tool's own dataset/split and are not reproduced here. Do not compare as identical-protocol results unless a tool is re-run on this split."
+}

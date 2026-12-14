@@ -1,0 +1,18 @@
+# Core runtime dependencies (training, inference, statistics, figures)
+# Install a CUDA-matched torch wheel for GPU use; see https://pytorch.org
+torch==2.14.1
+numpy==2.5.4
+scikit-learn==1.9.1
+pandas==3.1.1
+scipy==1.18.1
+joblib==1.6.0
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# RNA secondary structure (pip package name; provides the "RNA" module)
+ViennaRNA
+
+# Optional: editable Word build (scripts/build_word.py) and OMML conversion
+python-docx==1.2.0
+latex2mathml==3.81.1
+lxml

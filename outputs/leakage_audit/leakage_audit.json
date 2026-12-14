@@ -1,0 +1,119 @@
+{
+  "total_sites": 1082044,
+  "split_counts": {
+    "valid": 108251,
+    "train": 865582,
+    "test": 108211
+  },
+  "part1_41nt_cluster_isolation": {
+    "n_clusters": 808662,
+    "clusters_crossing_partitions": 0,
+    "isolated": true
+  },
+  "part2_exact_long_window_overlap": {
+    "valid": {
+      "s41": {
+        "n": 108251,
+        "exact_match_in_train": 0,
+        "fraction": 0.0
+      },
+      "s101": {
+        "n": 108251,
+        "exact_match_in_train": 0,
+        "fraction": 0.0
+      },
+      "s201": {
+        "n": 108251,
+        "exact_match_in_train": 0,
+        "fraction": 0.0
+      }
+    },
+    "test": {
+      "s41": {
+        "n": 108211,
+        "exact_match_in_train": 0,
+        "fraction": 0.0
+      },
+      "s101": {
+        "n": 108211,
+        "exact_match_in_train": 0,
+        "fraction": 0.0
+      },
+      "s201": {
+        "n": 108211,
+        "exact_match_in_train": 0,
+        "fraction": 0.0
+      }
+    }
+  },
+  "part3_cross_region_cluster_overlap": {
+    "CDS": {
+      "n_test": 31637,
+      "clusters_shared_with_CDS_train": 0,
+      "fraction": 0.0
+    },
+    "3UTR": {
+      "n_test": 26657,
+      "clusters_shared_with_CDS_train": 0,
+      "fraction": 0.0
+    },
+    "intron": {
+      "n_test": 24729,
+      "clusters_shared_with_CDS_train": 0,
+      "fraction": 0.0
+    },
+    "exon": {
+      "n_test": 20449,
+      "clusters_shared_with_CDS_train": 0,
+      "fraction": 0.0
+    },
+    "5UTR": {
+      "n_test": 3548,
+      "clusters_shared_with_CDS_train": 0,
+      "fraction": 0.0
+    },
+    "intergenic": {
+      "n_test": 1191,
+      "clusters_shared_with_CDS_train": 0,
+      "fraction": 0.0
+    }
+  },
+  "part3_clusters_spanning_multiple_regions": 49750,
+  "part3_total_clusters": 808662,
+  "part4_physical_window_overlap": {
+    "valid": {
+      "r20_41nt": {
+        "n": 108251,
+        "sites_with_train_neighbour": 35251,
+        "fraction": 0.32564133356735736
+      },
+      "r50_101nt": {
+        "n": 108251,
+        "sites_with_train_neighbour": 69359,
+        "fraction": 0.6407238732205707
+      },
+      "r100_201nt": {
+        "n": 108251,
+        "sites_with_train_neighbour": 87713,
+        "fraction": 0.8102742699836492
+      }
+    },
+    "test": {
+      "r20_41nt": {
+        "n": 108211,
+        "sites_with_train_neighbour": 34685,
+        "fraction": 0.3205311844452043
+      },
+      "r50_101nt": {
+        "n": 108211,
+        "sites_with_train_neighbour": 69092,
+        "fraction": 0.6384933139884116
+      },
+      "r100_201nt": {
+        "n": 108211,
+        "sites_with_train_neighbour": 87538,
+        "fraction": 0.8089565755791925
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "checkpoints": {
+    "E1_main": {
+      "tag": "e1/B6_argf",
+      "model_file": "e1\\B6_argf\\model.pt",
+      "sha256": "3b13c993b3e0201573d1579039a51880ac8a4394c4a166ae7966872dee08afa9",
+      "epochs_run": 21,
+      "best_epoch": 13,
+      "best_valid_macro_AUPR": 0.8668964879472055,
+      "test_macro_AUPR": 0.9240677062140797
+    },
+    "E5_seed42": {
+      "tag": "e5/seed_42",
+      "model_file": "e5\\seed_42\\model.pt",
+      "sha256": "9810d94e4619e74228a40d1574c78651d38ffd24cf1217f9d67caea08cd6aa48",
+      "epochs_run": 28,
+      "best_epoch": 20,
+      "best_valid_macro_AUPR": 0.8742126994874223,
+      "test_macro_AUPR": 0.9299843709650832
+    }
+  },
+  "test_score_gap": 0.0059166647510034975,
+  "root_cause": "The legacy seeding did not enable deterministic CUDA algorithms; the two independent processes stopped at different epochs and selected different checkpoints, giving different test scores.",
+  "determinism_now_applied": {
+    "cudnn.deterministic": true,
+    "cudnn.benchmark": false,
+    "torch.use_deterministic_algorithms": true,
+    "note": "warn_only=True for operators without a deterministic kernel"
+  }
+}
